@@ -63,7 +63,7 @@ export default function WebDevelopmentPage() {
         <div className="max-w-5xl mx-auto px-4 text-center">
           <h2 className="text-5xl font-light mb-12 text-gray-900">Ready to Build Your Next Web Project?</h2>
           <p className="text-2xl text-gray-500 mb-16 max-w-3xl mx-auto font-light leading-relaxed">
-            Let's discuss your requirements and create something amazing together.
+            Let&apos;s discuss your requirements and create something amazing together.
           </p>
           <a
             href="/contact"

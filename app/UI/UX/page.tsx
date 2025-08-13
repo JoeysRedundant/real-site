@@ -79,7 +79,7 @@ export default function UIUXPage() {
         <div className="max-w-5xl mx-auto px-4 text-center">
           <h2 className="text-5xl font-light mb-12 text-gray-900">Ready to Design Your Next Project?</h2>
           <p className="text-2xl text-gray-500 mb-16 max-w-3xl mx-auto font-light leading-relaxed">
-            Let's create beautiful, user-friendly designs that your customers will love.
+            Let&apos;s create beautiful, user-friendly designs that your customers will love.
           </p>
           <a
             href="/contact"

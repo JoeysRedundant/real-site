@@ -55,7 +55,7 @@ export default function ContactPage() {
             Get in Touch
           </h1>
           <p className="text-2xl text-gray-500 mb-16 max-w-3xl mx-auto leading-relaxed font-light">
-            Ready to start your next project? Let's discuss how we can bring your vision to life.
+            Ready to start your next project? Let&apos;s discuss how we can bring your vision to life.
           </p>
         </div>
       </section>
@@ -70,7 +70,7 @@ export default function ContactPage() {
 
               {submitStatus === 'success' && (
                 <div className="mb-8 p-6 bg-green-50/80 border border-green-200/50 rounded-2xl backdrop-blur-sm">
-                  <p className="text-green-800 font-medium text-lg">Thank you! Your message has been sent successfully. We'll get back to you soon.</p>
+                  <p className="text-green-800 font-medium text-lg">Thank you! Your message has been sent successfully. We&apos;ll get back to you soon.</p>
                 </div>
               )}
 
@@ -198,7 +198,7 @@ export default function ContactPage() {
               <div>
                 <h2 className="text-4xl font-light mb-12 text-gray-900">Contact Information</h2>
                 <p className="text-xl text-gray-500 mb-12 leading-relaxed font-light">
-                  We'd love to hear from you. Reach out to us through any of these channels or fill out the form and we'll get back to you within 24 hours.
+                  We&apos;d love to hear from you. Reach out to us through any of these channels or fill out the form and we&apos;ll get back to you within 24 hours.
                 </p>
               </div>
 
@@ -276,7 +276,7 @@ export default function ContactPage() {
         <div className="max-w-5xl mx-auto px-4 text-center">
           <h2 className="text-5xl font-light mb-12 text-gray-900">Ready to Start Your Project?</h2>
           <p className="text-2xl text-gray-500 mb-16 max-w-3xl mx-auto font-light leading-relaxed">
-            Let's discuss your ideas and create something amazing together.
+            Let&apos;s discuss your ideas and create something amazing together.
           </p>
           <div className="flex gap-6 justify-center flex-wrap">
             <Button className="bg-gray-900 text-white px-12 py-5 rounded-2xl text-xl font-medium hover:bg-gray-800 transition-all duration-300 transform hover:scale-[1.02] shadow-lg hover:shadow-xl">

@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 
 export default function HomePage() {
@@ -86,7 +85,7 @@ export default function HomePage() {
                 className="bg-white p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2"
               >
                 <div className="text-yellow-400 text-2xl mb-6">★★★★★</div>
-                <p className="text-gray-600 text-lg leading-relaxed mb-6 italic">"{testimonial.quote}"</p>
+                <p className="text-gray-600 text-lg leading-relaxed mb-6 italic">&ldquo;{testimonial.quote}&rdquo;</p>
                 <div className="font-semibold text-xl text-gray-900">{testimonial.name}</div>
                 <div className="text-gray-500">{testimonial.company}</div>
               </div>
@@ -100,7 +99,7 @@ export default function HomePage() {
         <div className="max-w-4xl mx-auto px-4 text-center">
           <h2 className="text-5xl font-bold mb-8 tracking-tight">Ready to Transform Your Digital Presence?</h2>
           <p className="text-xl text-gray-600 mb-12 max-w-2xl mx-auto">
-            Let's create something extraordinary together. Your vision, our expertise.
+            Let&apos;s create something extraordinary together. Your vision, our expertise.
           </p>
           <a
             href="mailto:hello@weblaunch.com"
@@ -144,12 +143,12 @@ const testimonials = [
     company: "CEO, TechStart Inc."
   },
   {
-    quote: "The most professional web development team we've worked with. They made the entire process seamless.",
+    quote: "The most professional web development team we&apos;ve worked with. They made the entire process seamless.",
     name: "Michael Chen",
     company: "Founder, GrowthLabs"
   },
   {
-    quote: "Our website's performance improved dramatically after WebLaunch's redesign. Highly recommended!",
+    quote: "Our website&apos;s performance improved dramatically after WebLaunch&apos;s redesign. Highly recommended!",
     name: "Emma Rodriguez",
     company: "Marketing Director, InnovateCo"
   }
